@@ -7,3 +7,5 @@ GUI App Ideas
 - Video converter FFMPEG App
 - Puzzle solving App
 - Podcast Aggregator App
+- Language Learning App
+- Flash Cards App
